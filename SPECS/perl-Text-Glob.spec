@@ -1,6 +1,6 @@
 Name: 		perl-Text-Glob
 Version: 	0.11
-Release: 	4%{?dist}
+Release: 	5%{?dist}
 Summary: 	Perl module to match globbing patterns against text
 License: 	GPL+ or Artistic
 URL: 		http://search.cpan.org/dist/Text-Glob/
@@ -44,6 +44,9 @@ chmod -R u+w $RPM_BUILD_ROOT/*
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.11-5
+- Rebuild with enable hardening (bug #1636329)
+
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 0.11-4
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
